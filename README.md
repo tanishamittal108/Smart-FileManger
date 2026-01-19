@@ -102,4 +102,4 @@ MIT License - See LICENSE file for details.
 
 ## Author
 
-Khush
+Tanisha Mittal
