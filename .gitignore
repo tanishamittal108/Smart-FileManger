@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+venv/
+env/
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Test/Demo folders
+TestFolder/
+BackupFolder/
+RestoredFolder/
+test/
+
+# Output files
+output.txt
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Batch launcher (optional, user-generated)
+smartfm.bat
